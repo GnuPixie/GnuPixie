@@ -1,54 +1,48 @@
-<p align="center">
-  <!-- A new, more reliable GIF -->
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZXE0NGg5amJpNWNvZ2Zucmg3ejg0Y2Vlcnl1YzdrbGs5OGV2cXphYSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/DH2omIz9XHzH1cUvYR/giphy.gif" width="100%">
-</p>
+# Stefan Jovanović
+### EECS Student | FOSS Enthusiast | Tinkerer
 
-<h1 align="center">
-  Hi there, I'm GnuPixie 👋
-</h1>
+**Based in Serbia.** I am an undergraduate at the **University of Belgrade, School of Electrical Engineering (ETF)**, enrolled in the **Electrical Engineering and Computing (ER)** program.
 
-<p align="center">
-  A tinkerer and FOSS enthusiast exploring the intersection of code and electronics. <br>
-  I'm passionate about building stuff and learning along the way.
-</p>
+My focus is on systems programming, firmware development, and cross-platform applications. I enjoy tinkering at the intersection of hardware and software, exploring how embedded systems can be integrated into unified, open-source environments.
 
+I am a firm advocate for free and open-source technology, as well as digital privacy, believing users should have full control over both their hardware and software.
+It's also why I enjoy modding mobile hardware: flashing custom ROMs and using root access to truly own my devices.
+
+
+---
+
+### 🛠 Technical Toolbox
+
+**Core Philosophy**
 <br>
+<img src="https://img.shields.io/badge/Open_Source-Software_%26_Hardware-3DA639?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="Open Source Software and Hardware" >
+<img src="https://img.shields.io/badge/GNU-Project-A42E2B?style=flat-square&logo=gnu&logoColor=white" alt="GNU Project" />
+<img src="https://img.shields.io/badge/FLOSS-Libre_Software-AE0000?style=flat-square&logo=freebsd&logoColor=white" alt="FLOSS" />
+<img src="https://img.shields.io/badge/Digital-Privacy-7D4698?style=flat-square&logo=torproject&logoColor=white" alt="Privacy" />
+
+**Languages**
+<br>
+<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" >
+<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" >
+<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=c-sharp&logoColor=white" alt="C#" >
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+
+**Embedded & Systems**
+<br>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" >
+<img src="https://img.shields.io/badge/AOSP-4CAF50?style=flat-square&logo=android&logoColor=white" alt="AOSP">
+<img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" >
+<img src="https://img.shields.io/badge/ESP32-E7332A?style=flat-square&logo=espressif&logoColor=white" alt="ESP" >
+<img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberry-pi&logoColor=white" alt="Raspberry Pi" />
+
+**Frameworks & Platforms**
+<br>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" >
+<img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React Native" >
+<img src="https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godot-engine&logoColor=white" alt="Godot" />
 
 ---
 
-### 🚀 My Tech Stack & Tools
+### 📈 GitHub Activity
 
-<p align="center">
-  <strong>Languages:</strong><br>
-  <!-- Nicer looking badges for C, C++, and C# -->
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#">
-</p>
-
-<p align="center">
-  <strong>Frameworks & Engines:</strong><br>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native">
-  <img src="https://img.shields.io/badge/Godot_Engine-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white" alt="Godot Engine">
-</p>
-
-<p align="center">
-  <strong>Hardware & OS:</strong><br>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino">
-  <img src="https://img.shields.io/badge/ESP-E7332A?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP">
-</p>
-
----
-
-### 📊 My GitHub Stats
-  
-<p align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GnuPixie&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="GnuPixie's Top Languages">
-</p> 
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/trinib/trinib/main/images/footer.svg" width="100%">
-</p>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GnuPixie&layout=compact&theme=transparent&hide_border=true&langs_count=8&count_private=true&custom_title=Most%20Used%20Languages" alt="GnuPixie's Top Languages" />
