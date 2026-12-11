@@ -1,0 +1,60 @@
+<svg width="860" height="190" viewBox="0 0 860 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .mono { font-family: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .status-dot { animation: pulse 2.6s ease-in-out infinite; }
+  </style>
+
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#222222" stroke-width="0.75"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Canvas -->
+  <rect x="0.5" y="0.5" width="859" height="189" fill="#161616" stroke="#393939" stroke-width="1"/>
+  <rect x="1" y="1" width="858" height="188" fill="url(#grid)" opacity="0.65"/>
+
+  <!-- IBM Carbon Left Accent Bar -->
+  <rect x="0" y="0" width="4" height="190" fill="#4589ff"/>
+
+  <!-- Top Telemetry Bar -->
+  <rect x="4" y="1" width="855" height="34" fill="#1b1b1b"/>
+  <line x1="4" y1="35" x2="859" y2="35" stroke="#2d2d2d" stroke-width="1"/>
+  <text x="24" y="22" fill="#8d8d8d" font-size="11" letter-spacing="1.5" class="mono">SYS://GNUPIXIE</text>
+
+  <circle cx="690" cy="18" r="3.5" fill="#42be65" class="status-dot"/>
+  <text x="702" y="22" fill="#a8a8a8" font-size="11" letter-spacing="1" class="mono">BELGRADE, RS · ETF</text>
+
+  <!-- Main Identity -->
+  <text x="24" y="92" fill="#f4f4f4" font-size="34" font-weight="600" letter-spacing="-0.5" class="sans">Stefan Jovanović</text>
+  <text x="24" y="119" fill="#a8a8a8" font-size="13.5" class="mono">Electrical Engineering &amp; Computing (ER)  //  University of Belgrade</text>
+
+  <!-- Bottom Divider -->
+  <line x1="24" y1="138" x2="836" y2="138" stroke="#262626" stroke-width="1"/>
+
+  <!-- Spec Chips -->
+  <g class="mono" font-size="10.5" letter-spacing="0.8">
+    <rect x="24" y="149" width="76" height="22" fill="#262626" stroke="#393939" stroke-width="1"/>
+    <text x="62" y="164" fill="#e0e0e0" text-anchor="middle">SYSTEMS</text>
+
+    <rect x="108" y="149" width="84" height="22" fill="#262626" stroke="#393939" stroke-width="1"/>
+    <text x="150" y="164" fill="#e0e0e0" text-anchor="middle">FIRMWARE</text>
+
+    <rect x="200" y="149" width="92" height="22" fill="#262626" stroke="#393939" stroke-width="1"/>
+    <text x="246" y="164" fill="#e0e0e0" text-anchor="middle">GNU/LINUX</text>
+
+    <rect x="300" y="149" width="108" height="22" fill="#262626" stroke="#393939" stroke-width="1"/>
+    <text x="354" y="164" fill="#e0e0e0" text-anchor="middle">LIBRE / FOSS</text>
+
+    <rect x="416" y="149" width="132" height="22" fill="#262626" stroke="#393939" stroke-width="1"/>
+    <text x="482" y="164" fill="#e0e0e0" text-anchor="middle">DIGITAL PRIVACY</text>
+  </g>
+
+  <!-- Right Footer Tag -->
+  <text x="836" y="164" fill="#6f6f6f" font-size="10.5" letter-spacing="1" text-anchor="end" class="mono">FREE SOFTWARE · OWNED HARDWARE</text>
+</svg>
