@@ -49,7 +49,7 @@
     <text x="246" y="164" fill="#e0e0e0" text-anchor="middle">GNU/LINUX</text>
 
     <rect x="300" y="149" width="108" height="22" fill="#262626" stroke="#393939" stroke-width="1"/>
-    <text x="354" y="164" fill="#e0e0e0" text-anchor="middle">LIBRE / FOSS</text>
+    <text x="354" y="164" fill="#e0e0e0" text-anchor="middle">AUDIO / DSP</text>
 
     <rect x="416" y="149" width="132" height="22" fill="#262626" stroke="#393939" stroke-width="1"/>
     <text x="482" y="164" fill="#e0e0e0" text-anchor="middle">DIGITAL PRIVACY</text>
